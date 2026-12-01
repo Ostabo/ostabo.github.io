@@ -98,6 +98,30 @@ export const Projects = () => {
       </LazyShow>
       <div className={`relative grid grid-cols-1 py-16 border-b timeline`}>
         <SlideInTimeLinePiece>
+          <div
+            className={`px-4 rounded-r-lg justify-self-end text-end border-r h-20 relative`}
+          >
+            {width > 658 ? (
+              <img
+                src={'/assets/images/htwg_logo.png'}
+                alt="htwg"
+                width="60"
+                className="absolute -right-16 top-5"
+              />
+            ) : null}
+            <h4 className={`text-xl`}>
+              <b>2026</b>
+            </h4>
+            <span>
+              Master of Science in
+              <br />
+              <i>Computer Science</i>
+            </span>
+          </div>
+          <TimelineCenter left={'top-4'} right={''} extra={'my-2'} />
+        </SlideInTimeLinePiece>
+
+        <SlideInTimeLinePiece>
           <div></div>
           <TimelineCenter left={''} right={'top-4'} height={'h-8'} />
           <div
@@ -224,14 +248,7 @@ export const Projects = () => {
             <span>
               Bachelor of Science in
               <br />
-              <i
-                data-tooltip-id="CS"
-                data-tooltip-place="bottom"
-                data-tooltip-content="Practiced Computer Science"
-              >
-                Angewandte Informatik
-                <Tooltip id="CS" className={'z-10'} />
-              </i>
+              <i>Applied Computer Science</i>
             </span>
           </div>
           <TimelineCenter left={'top-4'} />
